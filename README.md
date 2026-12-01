@@ -67,19 +67,6 @@ data/
     └── lab_values.json
 ```
 
-## Notebooks
-
-The notebooks in `notebooks/` cover these stages:
-
-1. Data exploration
-2. Image preprocessing
-3. OCR extraction
-4. Medicine extraction
-5. Laboratory result extraction
-6. JSON output
-7. Model evaluation
-8. OCR confidence scoring
-
 Open them with Jupyter from the project root or the `notebooks/` directory. Image preprocessing and OCR confidence examples will prompt for image samples when none are present.
 
 ## Project structure
